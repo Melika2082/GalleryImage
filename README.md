@@ -1,16 +1,39 @@
-# images
+# Image Gallery
 
-A new Flutter project.
+A **photo gallery** app built with **Flutter**: browse photos by category and open them in a full-screen viewer with pinch-to-zoom.
+
+## Key Features
+
+- ð¼ï¸ Category list (spring, autumn, summer, winter) alongside a scrollable image list
+- ð **Full-screen photo viewer** with zoom and pan (powered by `photo_view`)
+- ð®ð· RTL Persian interface
+
+## Technologies
+
+- **Flutter / Dart**
+- **photo_view** â zoomable image gallery
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Install the [Flutter SDK](https://docs.flutter.dev/get-started/install).
+2. Clone and run:
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+git clone https://github.com/Melika2082/GalleryImage.git
+cd GalleryImage
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+> **Note:** `lib/image_data_class.dart` references sample images in an `images/` folder (e.g. `images/bahar.jpg`) that is not included in this repository.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Project Structure
+
+```
+lib/
+âââ home_page.dart         # List + categories layout
+âââ category_list.dart     # Category column
+âââ photo_view.dart        # Full-screen zoom viewer
+âââ image_data_class.dart  # Image data
+âââ main.dart
+```
